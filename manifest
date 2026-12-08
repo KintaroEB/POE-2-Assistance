@@ -1,4 +1,4 @@
-﻿6.3
+﻿6.4
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,12 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+6.4
+--- OVERLAY ---
+  - added "ATLAS MIRROR" to the DASHBOARD
+  - added possibility to look for HIDEOUT REWARDS
+  - added PATHING TO ATLAS
+
 6.3
 --- OVERLAY ---
   - added SKILL COOLDOWNS to LUA Scripting
