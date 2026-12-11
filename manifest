@@ -1,4 +1,4 @@
-﻿6.6
+﻿6.7
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,10 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+6.7
+--- OVERLAY ---
+  - UPDATED for 1.0 <3
+
 6.6
 --- GENERAL ---
   - fixed MINIMAP REVEAL and ZOOMOUT for file checks on STAND ALONE CLIENT
