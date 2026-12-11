@@ -8,6 +8,11 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+6.6
+--- GENERAL ---
+  - fixed MINIMAP REVEAL and ZOOMOUT for file checks on STAND ALONE CLIENT
+  - 99.99% sure ^^
+
 6.5
 --- OVERLAY ---
   - a lot!
