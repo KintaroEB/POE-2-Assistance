@@ -1,4 +1,4 @@
-﻿6.4
+﻿6.5
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,15 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+6.5
+--- OVERLAY ---
+  - a lot!
+
+--- EDITOR ---
+  - adjusted ZOOMOUT and MINIMAP REVEAL to work for 1.0 release
+  - 99% sure it works - GOOD LUCK
+  - you can apply it 'before you queue up' !
+
 6.4
 --- OVERLAY ---
   - added "ATLAS MIRROR" to the DASHBOARD
