@@ -1,4 +1,4 @@
-﻿6.7
+﻿6.8
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,17 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+6.8
+--- OVERLAY ---
+  - FIXED skill cooldowns; correct keys are shown now
+
+--- EDITOR ---
+  - fixed NULL ATLAS FOG; removal of the ATLAS FOG works again like before
+    - added a tiny TINT to the FOG for 'style points'
+  - fixed a crash in ACT 5 with zoomout
+
+  ---> ALL CLIENT work with DX12
+
 6.7
 --- OVERLAY ---
   - UPDATED for 1.0 <3
