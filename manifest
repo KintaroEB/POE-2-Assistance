@@ -1,4 +1,4 @@
-﻿6.8
+﻿6.9
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,10 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+6.9
+  - VULKAN supported
+  - A LOT MORE ^^
+
 6.8
 --- OVERLAY ---
   - FIXED skill cooldowns; correct keys are shown now
