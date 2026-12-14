@@ -1,4 +1,4 @@
-﻿6.9
+﻿7.0
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,11 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+7.0
+  - some OVERLAY adjustments
+  - 5 FOLLOWER
+  - NAVMESH spam FIXED
+
 6.9
   - VULKAN supported
   - A LOT MORE ^^
