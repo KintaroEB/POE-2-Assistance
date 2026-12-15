@@ -1,4 +1,4 @@
-﻿7.1
+﻿7.2
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,10 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+7.2
+  - fixed the Atlas mouse-over and the lines between maps after today's game patch
+  - added HOTKEY for ATLAS OVERLAY toggle
+
 7.1
   - fixed CONTROLLER with ATLAS and TRIAL overlay
 
