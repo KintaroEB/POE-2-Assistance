@@ -1,4 +1,4 @@
-﻿7.3
+﻿7.4
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,18 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+7.4
+  - OVERLAY
+    - added RUNE STONES to FORCE SHOW
+    - setup the minimum amount to get ALERTED or DRAW them differently
+
+  - LUA ENGINE
+    - added WORLD.FRIENDS so friendly UNITS can be taken into scripting
+
+  - ATLAS MIRROR
+    - the current MIRROR is saved for the character
+    - you can discard it when issues occur
+
 7.3
   - OVERLAY RANGE increase
   - OVERLAY remembers now seen things
