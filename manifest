@@ -1,4 +1,4 @@
-﻿7.2
+﻿7.3
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,10 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+7.3
+  - OVERLAY RANGE increase
+  - OVERLAY remembers now seen things
+
 7.2
   - fixed the Atlas mouse-over and the lines between maps after today's game patch
   - added HOTKEY for ATLAS OVERLAY toggle
