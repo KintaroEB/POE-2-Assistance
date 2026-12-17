@@ -1,4 +1,4 @@
-﻿7.6
+﻿7.7
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,16 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+7.7 IN DEVELOPMENT
+
+  - ZONE INFO -
+    - LIVE PLAYER POSITION
+    - REAL TIME point of interest and NAVMESH markers 'LIVE'
+    - FULL VIEW on the browser render
+
+  - FORCE SHOW -
+    - RUNE STONES contents when nearby <3
+
 7.6
   - added GLORY detection per skill for the LUA ENGINE
   - <3 <3 <3
