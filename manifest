@@ -1,4 +1,4 @@
-﻿7.5
+﻿7.6
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,10 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+7.6
+  - added GLORY detection per skill for the LUA ENGINE
+  - <3 <3 <3
+
 7.5
   - BUG FIX ^^
 
