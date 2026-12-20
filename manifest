@@ -1,4 +1,4 @@
-﻿8.2
+﻿8.3
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,10 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+8.3
+  - RUNE STONES has now a SUMMARY popup; off by default
+  - added the option to ZONE INFO to display only the part your are in
+
 8.2
   - LUA ENGINE speed UPDATE
   - WORLD DATA speed UPDATE
