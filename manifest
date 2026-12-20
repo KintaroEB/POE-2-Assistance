@@ -1,4 +1,4 @@
-﻿8.1
+﻿8.2
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,11 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+8.2
+  - LUA ENGINE speed UPDATE
+  - WORLD DATA speed UPDATE
+  - JITTER and STUTTER should be gone now; if it ever was a thing to begin with prior ^^
+
 8.1
   - RUNE STONE combinations are now possible to set and mark
 
