@@ -1,4 +1,4 @@
-﻿8.0
+﻿8.1
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,9 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+8.1
+  - RUNE STONE combinations are now possible to set and mark
+
 8.0
   - potential BUG FIX
 
