@@ -1,4 +1,4 @@
-﻿7.9
+﻿8.0
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,9 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+8.0
+  - potential BUG FIX
+
 7.9 IN DEVELOPMENT
   - added the possiblity to mute character sounds like the high pitch sound from BLOODSTALKER
   - added generally new MONSTER SPELL EFFECTS to the LIVE VISUAL like the FLAME CIRCLE WALL
