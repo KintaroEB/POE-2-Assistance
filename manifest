@@ -1,4 +1,4 @@
-﻿8.3
+﻿8.4
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,12 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+8.4
+  - added the option to ZONE INFO to display only the part your are in
+  - added a SUMMARY listing to the RUNE STONES
+    - already done STONES are removed automatically
+  - added TROOP SEARCH and MARKING to ATLAS NODES / ATLAS MIRROR
+
 8.3
   - RUNE STONES has now a SUMMARY popup; off by default
   - added the option to ZONE INFO to display only the part your are in
