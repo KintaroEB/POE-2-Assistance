@@ -1,4 +1,4 @@
-﻿8.4
+﻿8.5
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,33 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+8.5
+  --- ATLAS MIRROR ---
+  
+  - NEW: a white frame shows the part of the Atlas you see in the game right now. It moves and zooms with you.
+  - NEW: "follow" moves the mirror along when you move the Atlas in the game. Your zoom in the mirror stays the same.
+  - NEW: switches for both under mirror settings > my view. Both are on by default.
+  - NEW: The Last Bastion has its own big icon and name.
+  - NEW: Ruins of Kingsmarch has its own big icon and name.
+  - NEW: castles have a castle icon and their name.
+  - NEW: Frozen Lake and The Sanguar Sanctuary have a bat icon and their name.
+  - NEW: Recruitment Outposts are a small shield with crossed swords.
+  - NEW: a gold edge on the shield = Veteran troop.
+  - NEW: a gold edge with a glow and a star = Elite troop.
+  - NEW: all new icons are explained in the legend below the map.
+  - CHANGED: the mirror is now turned to -45°, the real angle of the Atlas in the game.
+  - CHANGED: Recruitment Outposts no longer show their name when you zoom in. Hover one to see its troop.
+  - CHANGED: an outpost you already used is a plain dot.
+  
+  Good to know:
+  - The frame is wider at the top because the game shows the Atlas tilted.
+  - Zoomed far out, some castle names are hidden so they do not cover each other.
+
+  - NEW: a "targets" tab: Elite and Veteran outposts, castles and Citadels you have not done yet.
+  - NEW: each target shows how many maps you must run to get there. Click it to jump to it on the mirror.
+  - NEW: four switches choose what the list shows.
+  - CHANGED: the tab "hideout rewards" is now called "hideouts".
+
 8.4
   - added the option to ZONE INFO to display only the part your are in
   - added a SUMMARY listing to the RUNE STONES
