@@ -1,4 +1,4 @@
-﻿8.6
+﻿8.7
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,41 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+8.7
+  - on-screen zone time: a small box in the game with the time in your current zone (ZONE INFO, off by default)
+  - on-screen kill counter: your kills in the zone by rarity, normal / magic / rare / unique (ZONE INFO)
+  - XP tracker, zone time and kill counter snap together into one bar when more than one is on
+  - zone history now shows the time and the kills of each visit
+  - atlas: Ancient Modifiers and all other map modifiers can be found with the search
+  - atlas nodes: pick an Ancient Modifier from a list to mark its maps, or just mark any of them (PoE2)
+  - atlas search also looks at the modifier descriptions, for example "ultimatum" (PoE2)
+  - atlas mirror: search hits show how many maps you have to run to get there, nearest first (PoE2)
+  - atlas mirror: new button to sort the lists by nearest or farthest first (PoE2)
+  - atlas mirror: "targets" can also show the normal recruitment outposts, off by default (PoE2)
+  - atlas mirror: wider side panel (PoE2)
+  - lua scripting: new World.Corpses, find and mark dead enemies near you (PoE2)
+  - fixed: atlas mirror sometimes showed too few maps to run, or no number, when a closed map was in the way (PoE2)
+  - fixed: "Monstrous Treasure" shows its own text and icon again (PoE2)
+  
+  - ATLAS (PoE2): map modifiers are now found on every loaded map, also on locked maps and maps off the screen
+  - ATLAS (PoE2): search for "ancient modifier" to find all maps with an Ancient Modifier
+  - ATLAS (PoE2): search looks at what a modifier does. example: "ultimatum" finds maps with Trialmaster's Trainee
+  - ATLAS NODES: new list with all 48 Ancient Modifiers, pick one to mark the maps that have it
+  - ATLAS MIRROR: search hits now show how many maps you have to run to get there, nearest first
+  - ATLAS MIRROR: new button to switch the lists between nearest first and farthest first
+  - ATLAS MIRROR: targets has a new "Normal" button for Recruitment Outposts with normal troops (off by default)
+  - ATLAS MIRROR: the list on the right is wider
+  - ZONE INFO: new on-screen zone time, shows how long you are in the current zone (off by default)
+  - ZONE INFO: new on-screen kill counter for normal, magic, rare and unique enemies (off by default)
+  - ZONE INFO: XP tracker, zone time and kill counter snap together into one bar when more than one is on
+  - ZONE INFO: the zone history now shows the time and the kills for each zone
+  - The kill counter counts every enemy that dies near you, also kills by your minions and party members
+  - Fixed: the Atlas modifier "Monstrous Treasure" showed the wrong description
+  - Fixed: "maps to run" was missing or too low for some maps behind a closed map
+  
+  - ATLAS NODES: a rule has a "in targets" switch
+    -> adds a button for that rule to the targets list in the ATLAS MIRROR
+
 8.6
   - PATCH FIX
 
