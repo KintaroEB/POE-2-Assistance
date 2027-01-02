@@ -1,4 +1,4 @@
-﻿8.7
+﻿8.8
 updater_true
 min_updater_version=1.4
 
@@ -8,6 +8,15 @@ min_updater_version=1.4
 
 #--- LINE 9
 Changelog
+8.8
+  - LIVE VISUALS
+    - player owned and monnster owned effects are now visible too
+    - like vampiric sand disks
+      - those can be removed as well
+  
+  - FORCE SHOW and FORCE HIDE
+    - new look and a better search bar <3
+
 8.7
   - on-screen zone time: a small box in the game with the time in your current zone (ZONE INFO, off by default)
   - on-screen kill counter: your kills in the zone by rarity, normal / magic / rare / unique (ZONE INFO)
